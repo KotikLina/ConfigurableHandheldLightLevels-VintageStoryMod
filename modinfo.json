@@ -8,11 +8,9 @@
   "description": "Allows you to adjust the light brightness manually via the Config Lib menu",
   "version": "1.0.0",
   "dependencies": {
-    "game": "1.21.*", 
-    "unmixedglow": "1.0.*"
-  },
-  "sideDependencies": {
-    "configlib": "*"
+    "game": "1.21.6", 
+    "unmixedglow": "1.0.1",
+    "configlib": "1.10.14"
   },
   "side": "universal",
   "requiredOnClient": true,
