@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "patches": {
+    "integer": {
+      "configurablehandheldlightlevels:patches/survival-itemtypes-wearable-seraph-neck.json": {
+        "/0/value/2": "GEAR_AMULET_TEMPORAL_BRIGHTNESS"
+      },
+      "configurablehandheldlightlevels:patches/survival-blocktypes-wood-torch.json": {
+        "/0/value/2" : "TORCH_BRIGHTNESS"
+      },
+      "configurablehandheldlightlevels:patches/survival-blocktypes-clay-fired-oillamp.json": {
+        "/0/value/2" : "OILLAMP_BRIGHTNESS"
+      },
+      "configurablehandheldlightlevels:patches/survival-blocktypes-metal-lantern.json": {
+        "/0/value/2" : "LANTERN_BRIGHTNESS"
+      },
+      "configurablehandheldlightlevels:patches/survival-itemtypes-wearable-seraph-villager-nadiya-waist.json": {
+        "/0/value/*-miner-accessories/2": "NADIYAN_MINER_BELT_AND_LANTERN_BRIGHTNESS" 
+      }
+    }
+  },
+  "settings": { 
+    "integer": {
+      "GEAR_AMULET_TEMPORAL_BRIGHTNESS" : {
+	      "name": "gear-amulet-temporal-brightness",
+        "ingui": "gear-amulet-temporal-brightness",
+        "comment": "Changes the brightness of the temporal amulet (default=1)",
+        "default": 4,
+        "range": {
+          "min": 0,
+          "max": 31,
+          "step": 1
+        }
+      },
+      "TORCH_BRIGHTNESS": {
+	      "name": "torch-brightness",
+        "ingui": "torch-brightness",
+        "comment": "Changes the brightness of the torch (default=14)",
+        "default": 14,
+        "range": {
+          "min": 0,
+          "max": 31,
+          "step": 1
+        }
+      },
+      "OILLAMP_BRIGHTNESS": {
+	      "name": "oillamp-brightness",
+        "ingui": "oillamp-brightness",
+        "comment": "Changes the brightness of the oillamp (default=11)",
+        "default": 11,
+        "range": {
+          "min": 0,
+          "max": 31,
+          "step": 1
+        }
+      },
+      "LANTERN_BRIGHTNESS": {
+	      "name": "lantern-brightness",
+        "ingui": "lantern-brightness",
+        "comment": "Changes the brightness of the lantern (default=18)",
+        "default": 18,
+        "range": {
+          "min": 0,
+          "max": 31,
+          "step": 1
+        }
+      },
+      "NADIYAN_MINER_BELT_AND_LANTERN_BRIGHTNESS": {
+	      "name": "nadiyan-miner-belt-and-lantern-brightness",
+        "ingui": "nadiyan-miner-belt-and-lantern-brightness",
+        "comment": "Changes the brightness of the nadiyan miner belt and lantern (default=0)",
+        "default": 16,
+        "range": {
+          "min": 0,
+          "max": 31,
+          "step": 1
+        }
+      }
+    }
+  },
+  "formatting": []
+}

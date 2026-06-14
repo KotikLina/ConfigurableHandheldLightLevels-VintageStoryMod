@@ -1,0 +1,16 @@
+{
+  "torch-brightness": "Яркость факела",
+  "torch-brightness-comment": "Уровень яркости от стандартного горящего факела (default=14)",
+
+  "oillamp-brightness": "Яркость масляной лампы",
+  "oillamp-brightness-comment": "Уровень яркости масляной лампы из обожженной глины (default=11)",
+
+  "lantern-brightness": "Яркость фонарей",
+  "lantern-brightness-comment": "Уровень яркости металлических фонарей (default=18)",
+
+  "gear-amulet-temporal-brightness": "Яркость темпорального амулета",
+  "gear-amulet-temporal-brightness-comment": "Уровень яркости темпорального амулета (default=1)",
+
+  "nadiyan-miner-belt-and-lantern-brightness": "Яркость пояса с фонарем",
+  "nadiyan-miner-belt-and-lantern-brightness-comment": "Уровень яркости пояса шахтера Надии с фонарём (default=0)"
+}

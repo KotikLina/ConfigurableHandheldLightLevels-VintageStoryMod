@@ -1,0 +1,20 @@
+{
+  "type": "Content",
+  "modid": "configurablehandheldlightlevels",
+  "name": "Configurable Handheld Light Levels",
+  "authors": [
+    "kotiklinok"
+  ],
+  "description": "Allows you to adjust the light brightness manually via the Config Lib menu",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.21.*", 
+    "unmixedglow": "1.0.*"
+  },
+  "sideDependencies": {
+    "configlib": "*"
+  },
+  "side": "universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true
+}

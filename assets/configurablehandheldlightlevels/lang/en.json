@@ -1,0 +1,16 @@
+{
+  "torch-brightness": "Torch Brightness",
+  "torch-brightness-comment": "Light level of a standard burning torch (default=14)",
+
+  "oillamp-brightness": "Oil Lamp Brightness",
+  "oillamp-brightness-comment": "Light level of a fired clay oil lamp (default=11)",
+
+  "lantern-brightness": "Lantern Brightness",
+  "lantern-brightness-comment": "Light level of a metal lantern (default=18)",
+
+  "gear-amulet-temporal-brightness": "Temporal Amulet Brightness",
+  "gear-amulet-temporal-brightness-comment": "Light level of the temporal gear amulet (default=1)",
+
+  "nadiyan-miner-belt-and-lantern-brightness": "Miner Accessories Brightness",
+  "nadiyan-miner-belt-and-lantern-brightness-comment": "Light level of Nadiya's miner belt and lantern (default=0)"
+}

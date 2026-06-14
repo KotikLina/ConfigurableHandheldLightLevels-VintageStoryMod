@@ -1,0 +1,8 @@
+[
+  {
+    "op": "replace",
+    "file": "game:itemtypes/wearable/seraph/neck.json",
+    "path": "/lightHsvByType/*-gear-amulet-temporal",
+    "value": [32, 5, 3]
+  }
+]

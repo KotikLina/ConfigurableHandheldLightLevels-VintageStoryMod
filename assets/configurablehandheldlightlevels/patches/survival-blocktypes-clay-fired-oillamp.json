@@ -1,0 +1,8 @@
+[
+  {
+    "op": "replace",
+    "file": "game:blocktypes/clay/fired/oillamp.json",
+    "path": "/lightHsv",
+    "value": [4, 2, 11]
+  }
+]

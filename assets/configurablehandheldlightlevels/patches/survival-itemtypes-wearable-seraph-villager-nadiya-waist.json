@@ -1,0 +1,10 @@
+[
+  {
+    "op": "addmerge",
+    "file": "game:itemtypes/wearable/seraph/villager/nadiya/waist.json",
+    "path": "/lightHsvByType",
+    "value": { 
+        "*-miner-accessories": [7, 3, 16]
+    }
+  }
+]

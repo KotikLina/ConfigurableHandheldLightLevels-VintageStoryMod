@@ -1,0 +1,8 @@
+[
+  {
+    "op": "replace",
+    "file": "game:blocktypes/metal/lantern.json",
+    "path": "/lightHsv",
+    "value": [7, 3, 18]
+  }
+]

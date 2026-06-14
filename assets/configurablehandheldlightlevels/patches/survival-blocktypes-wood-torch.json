@@ -1,0 +1,8 @@
+[
+  {
+    "op": "replace",
+    "file": "game:blocktypes/wood/torch.json",
+    "path": "/lightHsvbyType/*-basic-lit-*",
+    "value": [4, 4, 14]
+  }
+]
